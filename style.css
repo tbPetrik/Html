@@ -1,0 +1,14 @@
+body {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL0Cb4KRQCfusyDiHuLGeZekxALTr-fr4bre6TBH_5Px3Vr2U4lKV5xW_V&s=10');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+}
